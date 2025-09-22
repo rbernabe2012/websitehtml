@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sempitecno - Soluciones Tecnológicas Empresariales</title>
+    
+    <meta name="description" content="Sempitecno ofrece soluciones tecnológicas avanzadas para departamentos de IT, ventas, servicio al cliente y marketing. Implementamos plataformas de monitoreo, bots con IA, CRM y contact centers.">
+    <meta name="author" content="Sempitecno">
+
+    <meta property="og:title" content="Sempitecno - Soluciones Tecnológicas Empresariales">
+    <meta property="og:description" content="Sempitecno ofrece soluciones tecnológicas avanzadas para departamentos de IT, ventas, servicio al cliente y marketing. Implementamos plataformas de monitoreo, bots con IA, CRM y contact centers.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=630&fit=crop">
+    <meta property="og:image:alt" content="Sempitecno - Tecnología empresarial">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sempitecno - Soluciones Tecnológicas Empresariales">
+    <meta name="twitter:description" content="Sempitecno ofrece soluciones tecnológicas avanzadas para departamentos de IT, ventas, servicio al cliente y marketing. Implementamos plataformas de monitoreo, bots con IA, CRM y contact centers.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=630&fit=crop">
+
+    <link rel="canonical" href="https://sempitecno.com">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Sempitecno",
+      "url": "https://sempitecno.com",
+      "description": "Sempitecno ofrece soluciones tecnológicas avanzadas para departamentos de IT, ventas, servicio al cliente y marketing.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sempitecno"
+      }
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'tech-gray': '#f8fafc',
+                        'tech-light': '#f1f5f9',
+                        'tech-pink': '#fdf2f8',
+                        'tech-accent': '#e2e8f0',
+                        'tech-dark': '#64748b'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-tech-gray text-gray-800">
+    <!-- Header with Navigation -->
+    <header class="bg-white/80 backdrop-blur-lg shadow-sm sticky top-0 z-40">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-400 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-microchip text-white text-lg"></i>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-purple-600 to-pink-500 bg-clip-text text-transparent">
+                        Sempitecno
+                    </span>
+                </div>
+
+                <!-- Desktop Navigation Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" onclick="showPage('inicio')" class="nav-link text-gray-900 font-medium hover:text-purple-600 transition-colors">Inicio</a>
+                    
+                    <!-- Productos Dropdown -->
+                    <div class="relative group">
+                        <button class="nav-link text-gray-900 font-medium hover:text-purple-600 transition-colors flex items-center">
+                            Productos <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-80 bg-white rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            <div class="p-4">
+                                <div class="space-y-4">
+                                    <div>
+                                        <h4 class="font-semibold text-purple-600 mb-2">IT / Tecnología</h4>
+                                        <div class="space-y-1">
+                                            <a href="#" onclick="showPage('zabbix')" class="block text-sm text-gray-700 hover:text-purple-600 py-1">Zabbix - Monitoreo</a>
+                                            <a href="#" onclick="showPage('otobo')" class="block text-sm text-gray-700 hover:text-purple-600 py-1">Otobo - Mesa de Ayuda</a>
+                                            <a href="#" onclick="showPage('glpi')" class="block text-sm text-gray-700 hover:text-purple-600 py-1">GLPI - Inventario</a>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-rose-600 mb-2">Ventas</h4>
+                                        <div class="space-y-1">
+                                            <a href="#" onclick="showPage('bots-ventas')" class="block text-sm text-gray-700 hover:text-rose-600 py-1">Bots IA Ventas</a>
+                                            <a href="#" onclick="showPage('twenty-crm')" class="block text-sm text-gray-700 hover:text-rose-600 py-1">Twenty CRM</a>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-teal-600 mb-2">Servicio al Cliente</h4>
+                                        <div class="space-y-1">
+                                            <a href="#" onclick="showPage('bots-servicio')" class="block text-sm text-gray-700 hover:text-teal-600 py-1">Bots IA Servicio</a>
+                                            <a href="#" onclick="showPage('zammad')" class="block text-sm text-gray-700 hover:text-teal-600 py-1">Zammad - Tickets</a>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-red-600 mb-2">Marketing</h4>
+                                        <div class="space-y-1">
+                                            <a href="#" onclick="showPage('contact-center')" class="block text-sm text-gray-700 hover:text-red-600 py-1">Contact Center</a>
+                                            <a href="#" onclick="showPage('bots-voz')" class="block text-sm text-gray-700 hover:text-red-600 py-1">Bots de Voz</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" onclick="showPage('industria')" class="nav-link text-gray-900 font-medium hover:text-purple-600 transition-colors">Industria</a>
+                    <a href="#" onclick="showPage('nosotros')" class="nav-link text-gray-900 font-medium hover:text-purple-600 transition-colors">Nosotros</a>
+                    <a href="#" onclick="showPage('contacto')" class="nav-link text-gray-900 font-medium hover:text-purple-600 transition-colors">Contacto</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden" onclick="toggleMobileMenu()">
+                    <i id="mobile-menu-icon" class="fas fa-bars text-gray-700 text-2xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden fixed inset-0 bg-white z-50">
+        <div class="flex flex-col h-full pt-24 px-6 space-y-4 text-center">
+            <a href="#" onclick="showPage('inicio')" class="text-2xl font-medium text-gray-800 hover:text-purple-600">Inicio</a>
+            
+            <!-- Mobile Productos Dropdown -->
+            <div>
+                <button onclick="toggleMobileSubMenu()" class="w-full text-2xl font-medium text-gray-800 hover:text-purple-600 flex items-center justify-center">
+                    Productos <i id="mobile-submenu-icon" class="fas fa-chevron-down ml-2 text-sm transition-transform"></i>
+                </button>
+                <div id="mobile-submenu-products" class="hidden mt-4 space-y-4">
+                        <div>
+                        <h4 class="font-semibold text-purple-600 mb-2">IT / Tecnología</h4>
+                        <a href="#" onclick="showPage('zabbix')" class="block text-lg text-gray-700 py-1">Zabbix</a>
+                        <a href="#" onclick="showPage('otobo')" class="block text-lg text-gray-700 py-1">Otobo</a>
+                        <a href="#" onclick="showPage('glpi')" class="block text-lg text-gray-700 py-1">GLPI</a>
+                    </div>
+                        <div>
+                        <h4 class="font-semibold text-rose-600 mb-2">Ventas</h4>
+                        <a href="#" onclick="showPage('bots-ventas')" class="block text-lg text-gray-700 py-1">Bots IA Ventas</a>
+                        <a href="#" onclick="showPage('twenty-crm')" class="block text-lg text-gray-700 py-1">Twenty CRM</a>
+                    </div>
+                        <div>
+                        <h4 class="font-semibold text-teal-600 mb-2">Servicio al Cliente</h4>
+                        <a href="#" onclick="showPage('bots-servicio')" class="block text-lg text-gray-700 py-1">Bots IA Servicio</a>
+                        <a href="#" onclick="showPage('zammad')" class="block text-lg text-gray-700 py-1">Zammad</a>
+                    </div>
+                        <div>
+                        <h4 class="font-semibold text-red-600 mb-2">Marketing</h4>
+                        <a href="#" onclick="showPage('contact-center')" class="block text-lg text-gray-700 py-1">Contact Center</a>
+                        <a href="#" onclick="showPage('bots-voz')" class="block text-lg text-gray-700 py-1">Bots de Voz</a>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#" onclick="showPage('industria')" class="text-2xl font-medium text-gray-800 hover:text-purple-600">Industria</a>
+            <a href="#" onclick="showPage('nosotros')" class="text-2xl font-medium text-gray-800 hover:text-purple-600">Nosotros</a>
+            <a href="#" onclick="showPage('contacto')" class="text-2xl font-medium text-gray-800 hover:text-purple-600">Contacto</a>
+        </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main id="main-content">
+        <!-- Página de Inicio -->
+        <div id="inicio" class="page">
+            <!-- Hero Section -->
+            <section class="relative min-h-screen flex items-center justify-center text-center overflow-hidden">
+                <!-- Background Image with Overlay -->
+                <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1920&h=1080&fit=crop');">
+                    <div class="absolute inset-0 bg-black/70"></div> <!-- Overlay for contrast -->
+                </div>
+                
+                <!-- Content -->
+                <div class="relative z-10 container mx-auto px-6 text-white">
+                    <div class="max-w-4xl mx-auto">
+                        <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                            Transformamos tu<br>
+                            <span class="bg-gradient-to-r from-purple-400 to-pink-500 bg-clip-text text-transparent">Empresa con Tecnología</span>
+                        </h1>
+                        <p class="text-lg md:text-xl text-gray-300 mb-10">
+                            Implementamos soluciones tecnológicas avanzadas que optimizan tus procesos, mejoran la eficiencia y potencian el crecimiento de tu negocio.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <button onclick="showPage('contacto')" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-4 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">
+                                Solicitar Consulta
+                            </button>
+                            <button onclick="showPage('nosotros')" class="bg-white/10 border-2 border-white/50 text-white px-8 py-4 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                Conocer Más
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why Choose Us Section -->
+            <section class="py-20 bg-white">
+                <div class="container mx-auto px-6">
+                    <div class="text-center mb-16 max-w-3xl mx-auto">
+                        <h2 class="text-4xl font-bold text-gray-800 mb-4">¿Por qué elegir Sempitecno?</h2>
+                        <p class="text-gray-600 text-lg">Ofrecemos soluciones tecnológicas de vanguardia adaptadas a las necesidades específicas de cada departamento</p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <!-- Monitoreo IT Card -->
+                        <div class="text-center p-6">
+                            <div class="w-20 h-20 bg-gradient-to-br from-blue-100 to-purple-100 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+                                <i class="fas fa-desktop text-3xl text-purple-600"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Monitoreo IT</h3>
+                            <p class="text-gray-600">Supervisión 24/7 de tu infraestructura tecnológica.</p>
+                        </div>
+
+                        <!-- Inteligencia Artificial Card -->
+                        <div class="text-center p-6">
+                            <div class="w-20 h-20 bg-gradient-to-br from-pink-100 to-rose-100 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+                                <i class="fas fa-robot text-3xl text-rose-600"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Inteligencia Artificial</h3>
+                            <p class="text-gray-600">Bots inteligentes para atención al cliente y ventas.</p>
+                        </div>
+
+                        <!-- Gestión de Clientes Card -->
+                        <div class="text-center p-6">
+                            <div class="w-20 h-20 bg-gradient-to-br from-green-100 to-teal-100 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+                                <i class="fas fa-headset text-3xl text-teal-600"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Gestión de Clientes</h3>
+                            <p class="text-gray-600">CRM avanzado y herramientas de contact center.</p>
+                        </div>
+
+                        <!-- Análisis y Reportes Card -->
+                        <div class="text-center p-6">
+                            <div class="w-20 h-20 bg-gradient-to-br from-orange-100 to-red-100 rounded-2xl flex items-center justify-center mb-6 mx-auto">
+                                <i class="fas fa-chart-pie text-3xl text-red-600"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-2">Análisis y Reportes</h3>
+                            <p class="text-gray-600">Insights profundos para la toma de decisiones.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Solutions by Department Section -->
+            <section class="py-20 bg-tech-light">
+                <div class="container mx-auto px-6">
+                    <div class="text-center mb-16 max-w-3xl mx-auto">
+                        <h2 class="text-4xl font-bold text-gray-800 mb-4">Soluciones por Departamento</h2>
+                        <p class="text-gray-600 text-lg">Cada área de tu empresa tiene necesidades específicas. Descubre nuestras soluciones especializadas.</p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <!-- IT Card -->
+                        <div class="bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+                            <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center mb-6">
+                                <i class="fas fa-server text-white text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-4">IT & Tecnología</h3>
+                            <ul class="text-gray-600 space-y-2 mb-6 flex-grow">
+                                <li>• Zabbix</li>
+                                <li>• Otobo</li>
+                                <li>• GLPI</li>
+                            </ul>
+                            <button onclick="showPage('contacto')" class="mt-auto bg-purple-100 text-purple-700 font-semibold py-2 px-4 rounded-lg hover:bg-purple-200 transition-colors">
+                                Ver soluciones
+                            </button>
+                        </div>
+
+                        <!-- Ventas Card -->
+                        <div class="bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+                            <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-600 rounded-xl flex items-center justify-center mb-6">
+                                <i class="fas fa-chart-line text-white text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-4">Ventas</h3>
+                            <ul class="text-gray-600 space-y-2 mb-6 flex-grow">
+                                <li>• Bots de IA</li>
+                                <li>• CRM Twenty</li>
+                            </ul>
+                            <button onclick="showPage('contacto')" class="mt-auto bg-rose-100 text-rose-700 font-semibold py-2 px-4 rounded-lg hover:bg-rose-200 transition-colors">
+                                Ver soluciones
+                            </button>
+                        </div>
+
+                        <!-- Atención al Cliente Card -->
+                        <div class="bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+                            <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-teal-600 rounded-xl flex items-center justify-center mb-6">
+                                <i class="fas fa-headset text-white text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-4">Atención al Cliente</h3>
+                            <ul class="text-gray-600 space-y-2 mb-6 flex-grow">
+                                <li>• Bots Inteligentes</li>
+                                <li>• Zammad</li>
+                            </ul>
+                            <button onclick="showPage('contacto')" class="mt-auto bg-teal-100 text-teal-700 font-semibold py-2 px-4 rounded-lg hover:bg-teal-200 transition-colors">
+                                Ver soluciones
+                            </button>
+                        </div>
+
+                        <!-- Marketing Card -->
+                        <div class="bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all duration-300 flex flex-col">
+                            <div class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-600 rounded-xl flex items-center justify-center mb-6">
+                                <i class="fas fa-bullhorn text-white text-2xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-4">Marketing</h3>
+                            <ul class="text-gray-600 space-y-2 mb-6 flex-grow">
+                                <li>• Contact Center</li>
+                                <li>• Bots de Voz</li>
+                            </ul>
+                            <button onclick="showPage('contacto')" class="mt-auto bg-red-100 text-red-700 font-semibold py-2 px-4 rounded-lg hover:bg-red-200 transition-colors">
+                                Ver soluciones
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Final CTA Section for Home Page -->
+            <section class="bg-white py-16">
+                <div class="container mx-auto px-6">
+                    <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                        <h2 class="text-4xl font-bold text-white mb-4">¿Listo para transformar tu empresa?</h2>
+                        <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                            Nuestros expertos están listos para ayudarte a implementar la solución perfecta para tu negocio.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                Contactar Ahora
+                            </button>
+                            <button onclick="showPage('industria')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                Ver Casos de Uso
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Páginas de Productos -->
+        <div id="zabbix" class="page hidden">
+            <div class="min-h-screen bg-white py-20">
+                <div class="container mx-auto px-6">
+                    <!-- Product Hero -->
+                    <section class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                        <div>
+                            <h1 class="text-5xl font-bold mb-4">Zabbix - Monitoreo Empresarial</h1>
+                            <p class="text-xl text-gray-600 mb-8">La solución de monitoreo más completa para supervisar tu infraestructura IT en tiempo real. Detecta problemas antes de que afecten a tu negocio.</p>
+                            <div class="flex gap-4">
+                                <button onclick="showPage('contacto')" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">Solicitar Demo</button>
+                                <button class="bg-gray-200 text-gray-800 px-8 py-3 rounded-xl font-semibold hover:bg-gray-300 transition-all duration-300">Ver Precios</button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop" alt="Zabbix Monitoring" class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                        </div>
+                    </section>
+
+                    <!-- Product Content -->
+                    <div class="max-w-5xl mx-auto">
+                        <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Beneficios Clave</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-rocket text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Reducción de Downtime</h4><p class="text-gray-600 text-sm">Detecta problemas antes de que afecten a los usuarios.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-cogs text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Optimización de Recursos</h4><p class="text-gray-600 text-sm">Analiza el uso de CPU, memoria y disco para una mejor planificación.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-eye text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Visibilidad Completa</h4><p class="text-gray-600 text-sm">Centraliza el monitoreo de toda tu infraestructura en un solo lugar.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-expand-arrows-alt text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Escalabilidad</h4><p class="text-gray-600 text-sm">Capaz de monitorear desde pequeños entornos hasta grandes infraestructuras.</p></div>
+                            </div>
+                        </div>
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Casos de Uso Comunes</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-server text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Monitoreo de Servidores</h4><p class="text-gray-600 text-sm">Supervisa el estado y rendimiento de servidores Windows y Linux.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-network-wired text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Supervisión de Red</h4><p class="text-gray-600 text-sm">Analiza el tráfico y la salud de switches, routers y firewalls.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-bell text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Alertas Proactivas</h4><p class="text-gray-600 text-sm">Configura notificaciones automáticas por email, SMS o Slack.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-chart-line text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Análisis de Rendimiento</h4><p class="text-gray-600 text-sm">Genera reportes históricos para identificar tendencias.</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-tech-light rounded-3xl p-8 lg:p-12">
+                            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Características Principales</h2>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Monitoreo en tiempo real</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Alertas automáticas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Dashboard personalizable</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Monitoreo de red</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Histórico de métricas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración con terceros</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Monitoreo de apps web</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Escalación de incidentes</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>API REST completa</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Mapas de red visuales</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Monitoreo de bases de datos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Detección de servicios</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Reportes automatizados</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Control de acceso granular</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Monitoreo de logs</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Predicción de tendencias</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                            <h2 class="text-4xl font-bold text-white mb-4">¿Listo para potenciar tu Departamento de IT?</h2>
+                            <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                                Nuestras soluciones están diseñadas para integrarse perfectamente y llevar tu operación al siguiente nivel.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                    Solicitar Consulta
+                                </button>
+                                <button onclick="showPage('inicio')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                    Ver más soluciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="otobo" class="page hidden">
+            <div class="min-h-screen bg-white py-20">
+                <div class="container mx-auto px-6">
+                    <!-- Product Hero -->
+                    <section class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                        <div>
+                            <h1 class="text-5xl font-bold mb-4">Otobo - Mesa de Ayuda</h1>
+                            <p class="text-xl text-gray-600 mb-8">Centraliza y automatiza la gestión de tickets de soporte para ofrecer una atención más rápida y eficiente a tus usuarios.</p>
+                            <div class="flex gap-4">
+                                <button onclick="showPage('contacto')" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">Solicitar Demo</button>
+                                <button class="bg-gray-200 text-gray-800 px-8 py-3 rounded-xl font-semibold hover:bg-gray-300 transition-all duration-300">Ver Precios</button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=400&fit=crop" alt="OTOBO Help Desk" class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                        </div>
+                    </section>
+
+                    <!-- Product Content -->
+                    <div class="max-w-5xl mx-auto">
+                        <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Beneficios Clave</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-sitemap text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Organización Centralizada</h4><p class="text-gray-600 text-sm">Gestiona todas las solicitudes de soporte desde un único punto.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-tachometer-alt text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Mejora de la Eficiencia</h4><p class="text-gray-600 text-sm">Automatiza la asignación de tickets y los flujos de trabajo.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-book text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Base de Conocimiento</h4><p class="text-gray-600 text-sm">Permite a los usuarios resolver problemas comunes por sí mismos.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-file-contract text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Cumplimiento de SLAs</h4><p class="text-gray-600 text-sm">Monitorea y garantiza los tiempos de respuesta y solución.</p></div>
+                            </div>
+                        </div>
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Casos de Uso Comunes</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-headset text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Soporte Técnico Interno</h4><p class="text-gray-600 text-sm">Gestiona las incidencias y solicitudes de los empleados.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-users text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Atención al Cliente</h4><p class="text-gray-600 text-sm">Centraliza las consultas de clientes por email o portal.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-exchange-alt text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Gestión de Cambios IT</h4><p class="text-gray-600 text-sm">Documenta y aprueba cambios en la infraestructura.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-life-ring text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Portal de Autoservicio</h4><p class="text-gray-600 text-sm">Ofrece a los usuarios un canal para crear tickets y consultar FAQs.</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-tech-light rounded-3xl p-8 lg:p-12">
+                            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Características Principales</h2>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión completa de tickets</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Portal de autoservicio</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Automatización de procesos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Base de conocimiento</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>SLA configurables</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Escalación automática</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración con email</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Dashboard de métricas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Reportes detallados</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>API para integraciones</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de activos IT</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Flujos de trabajo</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                            <h2 class="text-4xl font-bold text-white mb-4">¿Listo para potenciar tu Departamento de IT?</h2>
+                            <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                                Nuestras soluciones están diseñadas para integrarse perfectamente y llevar tu operación al siguiente nivel.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                    Solicitar Consulta
+                                </button>
+                                <button onclick="showPage('inicio')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                    Ver más soluciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="glpi" class="page hidden">
+            <div class="min-h-screen bg-white py-20">
+                <div class="container mx-auto px-6">
+                    <!-- Product Hero -->
+                    <section class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                        <div>
+                            <h1 class="text-5xl font-bold mb-4">GLPI - Inventario y Soporte</h1>
+                            <p class="text-xl text-gray-600 mb-8">Gestiona todo tu parque informático de forma automática, desde hardware y software hasta contratos, todo integrado con una potente mesa de ayuda.</p>
+                            <div class="flex gap-4">
+                                <button onclick="showPage('contacto')" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">Solicitar Demo</button>
+                                <button class="bg-gray-200 text-gray-800 px-8 py-3 rounded-xl font-semibold hover:bg-gray-300 transition-all duration-300">Ver Precios</button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=400&fit=crop" alt="GLPI Inventory" class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                        </div>
+                    </section>
+
+                    <!-- Product Content -->
+                    <div class="max-w-5xl mx-auto">
+                        <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Beneficios Clave</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-search text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Inventario Preciso</h4><p class="text-gray-600 text-sm">Descubre y gestiona automáticamente todos los activos de tu red.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-dollar-sign text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Control de Costos</h4><p class="text-gray-600 text-sm">Optimiza el uso de licencias de software y gestiona contratos.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-cubes text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Gestión Integrada</h4><p class="text-gray-600 text-sm">Combina la gestión de activos con una potente mesa de ayuda.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-shield-alt text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Cumplimiento y Seguridad</h4><p class="text-gray-600 text-sm">Mantén un registro detallado de todo tu parque informático.</p></div>
+                            </div>
+                        </div>
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Casos de Uso Comunes</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-laptop text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Inventario de Activos</h4><p class="text-gray-600 text-sm">Realiza un seguimiento de PCs, servidores, impresoras y software.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-recycle text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Gestión del Ciclo de Vida</h4><p class="text-gray-600 text-sm">Controla los activos desde la compra hasta su retirada.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-tools text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Soporte y Mantenimiento</h4><p class="text-gray-600 text-sm">Asocia tickets de soporte directamente a los activos afectados.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-wallet text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Planificación de Presupuesto</h4><p class="text-gray-600 text-sm">Usa datos del inventario para planificar futuras compras.</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-tech-light rounded-3xl p-8 lg:p-12">
+                            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Características Principales</h2>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Inventario de hardware</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de software</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Mesa de ayuda integrada</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de contratos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Seguimiento de garantías</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Base de proveedores</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de reservas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Reportes financieros</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de ubicaciones</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de proyectos</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                            <h2 class="text-4xl font-bold text-white mb-4">¿Listo para potenciar tu Departamento de IT?</h2>
+                            <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                                Nuestras soluciones están diseñadas para integrarse perfectamente y llevar tu operación al siguiente nivel.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                    Solicitar Consulta
+                                </button>
+                                <button onclick="showPage('inicio')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                    Ver más soluciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="bots-ventas" class="page hidden">
+            <div class="min-h-screen bg-white py-20">
+                <div class="container mx-auto px-6">
+                    <!-- Product Hero -->
+                    <section class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                        <div>
+                            <h1 class="text-5xl font-bold mb-4">Bots IA para Ventas</h1>
+                            <p class="text-xl text-gray-600 mb-8">Automatiza la calificación de leads, agenda citas y responde preguntas 24/7 a través de WhatsApp, web y teléfono, liberando a tu equipo para cerrar más tratos.</p>
+                            <div class="flex gap-4">
+                                <button onclick="showPage('contacto')" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">Solicitar Demo</button>
+                                <button class="bg-gray-200 text-gray-800 px-8 py-3 rounded-xl font-semibold hover:bg-gray-300 transition-all duration-300">Ver Precios</button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=600&h=400&fit=crop" alt="Sales AI Bot" class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                        </div>
+                    </section>
+
+                    <!-- Product Content -->
+                    <div class="max-w-5xl mx-auto">
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Beneficios Clave</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-clock text-3xl text-rose-600"></i></div><h4 class="font-bold text-lg mb-2">Disponibilidad 24/7</h4><p class="text-gray-600 text-sm">Captura y califica leads en cualquier momento.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-chart-bar text-3xl text-rose-600"></i></div><h4 class="font-bold text-lg mb-2">Aumento de Productividad</h4><p class="text-gray-600 text-sm">Automatiza tareas repetitivas para que tu equipo se enfoque en cerrar tratos.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-bolt text-3xl text-rose-600"></i></div><h4 class="font-bold text-lg mb-2">Respuesta Inmediata</h4><p class="text-gray-600 text-sm">Reduce el tiempo de respuesta, mejorando la conversión.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-sync-alt text-3xl text-rose-600"></i></div><h4 class="font-bold text-lg mb-2">Integración con CRM</h4><p class="text-gray-600 text-sm">Sincroniza automáticamente toda la información con tu sistema CRM.</p></div>
+                            </div>
+                        </div>
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Casos de Uso Comunes</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-filter text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Calificación de Leads</h4><p class="text-gray-600 text-sm">Interactúa con visitantes del sitio web para identificar clientes potenciales.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-calendar-check text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Agendamiento de Demos</h4><p class="text-gray-600 text-sm">Coordina y agenda reuniones directamente en el calendario del vendedor.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fab fa-whatsapp text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Seguimiento por WhatsApp</h4><p class="text-gray-600 text-sm">Envía recordatorios y mensajes de seguimiento a prospectos.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-question-circle text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Atención de Primer Nivel</h4><p class="text-gray-600 text-sm">Responde preguntas frecuentes sobre productos y precios.</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-tech-light rounded-3xl p-8 lg:p-12">
+                            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Características Principales</h2>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Atención 24/7 en WhatsApp</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Chat web inteligente</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Llamadas automatizadas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Calificación de leads</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Seguimiento personalizado</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración con CRM</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Agendamiento automático</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Análisis de sentimientos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Escalación inteligente</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Métricas de conversión</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                            <h2 class="text-4xl font-bold text-white mb-4">¿Listo para impulsar tu Equipo de Ventas?</h2>
+                            <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                                Nuestras soluciones están diseñadas para integrarse perfectamente y llevar tu operación al siguiente nivel.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                    Solicitar Consulta
+                                </button>
+                                <button onclick="showPage('inicio')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                    Ver más soluciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="twenty-crm" class="page hidden">
+            <div class="min-h-screen bg-white py-20">
+                <div class="container mx-auto px-6">
+                    <!-- Product Hero -->
+                    <section class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                        <div>
+                            <h1 class="text-5xl font-bold mb-4">Twenty - CRM Moderno</h1>
+                            <p class="text-xl text-gray-600 mb-8">Un CRM de código abierto y personalizable con una experiencia de usuario excepcional para gestionar contactos, oportunidades y comunicaciones de manera eficiente.</p>
+                            <div class="flex gap-4">
+                                <button onclick="showPage('contacto')" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">Solicitar Demo</button>
+                                <button class="bg-gray-200 text-gray-800 px-8 py-3 rounded-xl font-semibold hover:bg-gray-300 transition-all duration-300">Ver Precios</button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Twenty CRM" class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                        </div>
+                    </section>
+
+                    <!-- Product Content -->
+                    <div class="max-w-5xl mx-auto">
+                        <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Beneficios Clave</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-eye text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Visibilidad 360° del Cliente</h4><p class="text-gray-600 text-sm">Centraliza toda la información y las interacciones con los clientes.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-stream text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Pipeline de Ventas Claro</h4><p class="text-gray-600 text-sm">Visualiza y gestiona el progreso de cada oportunidad de venta.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-drafting-compass text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Personalización Total</h4><p class="text-gray-600 text-sm">Adapta el CRM a los procesos y necesidades específicas de tu empresa.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-code-branch text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Código Abierto y Escalable</h4><p class="text-gray-600 text-sm">Controla tus datos y escala la solución sin límites.</p></div>
+                            </div>
+                        </div>
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Casos de Uso Comunes</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-bullseye text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Gestión de Oportunidades</h4><p class="text-gray-600 text-sm">Sigue el ciclo de vida de cada venta, desde el lead hasta el cierre.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-robot text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Automatización de Tareas</h4><p class="text-gray-600 text-sm">Crea flujos de trabajo para automatizar el seguimiento y las notificaciones.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-users-cog text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Segmentación de Clientes</h4><p class="text-gray-600 text-sm">Organiza tus contactos para campañas de marketing dirigidas.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-chart-pie text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Análisis de Rendimiento</h4><p class="text-gray-600 text-sm">Genera reportes para medir la efectividad del equipo de ventas.</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-tech-light rounded-3xl p-8 lg:p-12">
+                            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Características Principales</h2>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de contactos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Pipeline de ventas visual</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Automatización de marketing</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Seguimiento de oportunidades</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de tareas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Calendario integrado</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Reportes de ventas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración con email</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Personalización avanzada</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración API</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                            <h2 class="text-4xl font-bold text-white mb-4">¿Listo para impulsar tu Equipo de Ventas?</h2>
+                            <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                                Nuestras soluciones están diseñadas para integrarse perfectamente y llevar tu operación al siguiente nivel.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                    Solicitar Consulta
+                                </button>
+                                <button onclick="showPage('inicio')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                    Ver más soluciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="bots-servicio" class="page hidden">
+            <div class="min-h-screen bg-white py-20">
+                <div class="container mx-auto px-6">
+                    <!-- Product Hero -->
+                    <section class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                        <div>
+                            <h1 class="text-5xl font-bold mb-4">Bots IA para Servicio al Cliente</h1>
+                            <p class="text-xl text-gray-600 mb-8">Ofrece soporte instantáneo y eficiente 24/7 a través de WhatsApp y web. Resuelve consultas frecuentes y libera a tu equipo para casos complejos.</p>
+                            <div class="flex gap-4">
+                                <button onclick="showPage('contacto')" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">Solicitar Demo</button>
+                                <button class="bg-gray-200 text-gray-800 px-8 py-3 rounded-xl font-semibold hover:bg-gray-300 transition-all duration-300">Ver Precios</button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=600&h=400&fit=crop" alt="Customer Service AI Bot" class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                        </div>
+                    </section>
+
+                    <!-- Product Content -->
+                    <div class="max-w-5xl mx-auto">
+                        <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Beneficios Clave</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-headset text-3xl text-teal-600"></i></div><h4 class="font-bold text-lg mb-2">Soporte Ininterrumpido</h4><p class="text-gray-600 text-sm">Ofrece atención al cliente 24/7, reduciendo los tiempos de espera.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-check-double text-3xl text-teal-600"></i></div><h4 class="font-bold text-lg mb-2">Resolución Inmediata</h4><p class="text-gray-600 text-sm">Resuelve un alto porcentaje de consultas de forma automática.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-users text-3xl text-teal-600"></i></div><h4 class="font-bold text-lg mb-2">Reducción de Carga Operativa</h4><p class="text-gray-600 text-sm">Libera a los agentes humanos para que se centren en problemas complejos.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-handshake text-3xl text-teal-600"></i></div><h4 class="font-bold text-lg mb-2">Experiencia Consistente</h4><p class="text-gray-600 text-sm">Proporciona respuestas estandarizadas y precisas en todos los canales.</p></div>
+                            </div>
+                        </div>
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Casos de Uso Comunes</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-info-circle text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Resolución de FAQs</h4><p class="text-gray-600 text-sm">Responde preguntas frecuentes sobre productos y servicios.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-truck text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Seguimiento de Pedidos</h4><p class="text-gray-600 text-sm">Proporciona información en tiempo real sobre el estado de envíos.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-wrench text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Soporte Técnico Básico</h4><p class="text-gray-600 text-sm">Guía a los usuarios a través de pasos de solución de problemas.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-star text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Recopilación de Feedback</h4><p class="text-gray-600 text-sm">Realiza encuestas de satisfacción después de cada interacción.</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-tech-light rounded-3xl p-8 lg:p-12">
+                            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Características Principales</h2>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Soporte multicanal</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Respuestas instantáneas 24/7</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Resolución automática</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Escalación a humanos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Base de conocimiento</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Análisis de emociones</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Seguimiento de casos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Métricas de satisfacción</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración con sistemas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Aprendizaje continuo</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                            <h2 class="text-4xl font-bold text-white mb-4">¿Listo para mejorar tu Servicio al Cliente?</h2>
+                            <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                                Nuestras soluciones están diseñadas para integrarse perfectamente y llevar tu operación al siguiente nivel.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                    Solicitar Consulta
+                                </button>
+                                <button onclick="showPage('inicio')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                    Ver más soluciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="zammad" class="page hidden">
+            <div class="min-h-screen bg-white py-20">
+                <div class="container mx-auto px-6">
+                    <!-- Product Hero -->
+                    <section class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                        <div>
+                            <h1 class="text-5xl font-bold mb-4">Zammad - Sistema de Tickets</h1>
+                            <p class="text-xl text-gray-600 mb-8">Centraliza las interacciones de email, WhatsApp, chat y redes sociales en una única interfaz para ofrecer una atención rápida y organizada.</p>
+                            <div class="flex gap-4">
+                                <button onclick="showPage('contacto')" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">Solicitar Demo</button>
+                                <button class="bg-gray-200 text-gray-800 px-8 py-3 rounded-xl font-semibold hover:bg-gray-300 transition-all duration-300">Ver Precios</button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600&h=400&fit=crop" alt="Zammad Ticket System" class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                        </div>
+                    </section>
+
+                    <!-- Product Content -->
+                    <div class="max-w-5xl mx-auto">
+                        <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Beneficios Clave</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-compress-arrows-alt text-3xl text-red-600"></i></div><h4 class="font-bold text-lg mb-2">Visión Unificada del Cliente</h4><p class="text-gray-600 text-sm">Consolida todas las conversaciones en un solo historial.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-mouse-pointer text-3xl text-red-600"></i></div><h4 class="font-bold text-lg mb-2">Interfaz Intuitiva</h4><p class="text-gray-600 text-sm">Fácil de aprender y usar tanto para agentes como para administradores.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-magic text-3xl text-red-600"></i></div><h4 class="font-bold text-lg mb-2">Automatización Inteligente</h4><p class="text-gray-600 text-sm">Crea flujos de trabajo para automatizar tareas repetitivas.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-chart-area text-3xl text-red-600"></i></div><h4 class="font-bold text-lg mb-2">Reportes Completos</h4><p class="text-gray-600 text-sm">Analiza métricas clave como tiempos de respuesta y volumen de tickets.</p></div>
+                            </div>
+                        </div>
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Casos de Uso Comunes</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-comments text-3xl text-orange-600"></i></div><h4 class="font-bold text-lg mb-2">Soporte Multicanal</h4><p class="text-gray-600 text-sm">Gestiona tickets de email, chat web, Facebook y Twitter.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-book-open text-3xl text-orange-600"></i></div><h4 class="font-bold text-lg mb-2">Base de Conocimiento</h4><p class="text-gray-600 text-sm">Permite a agentes y clientes encontrar respuestas rápidamente.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-tasks text-3xl text-orange-600"></i></div><h4 class="font-bold text-lg mb-2">Cumplimiento de SLAs</h4><p class="text-gray-600 text-sm">Define y monitorea los acuerdos de nivel de servicio.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-hands-helping text-3xl text-orange-600"></i></div><h4 class="font-bold text-lg mb-2">Colaboración en Equipo</h4><p class="text-gray-600 text-sm">Permite a los agentes colaborar en tickets complejos.</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-tech-light rounded-3xl p-8 lg:p-12">
+                            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Características Principales</h2>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Tickets por email</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración WhatsApp</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Chat web en tiempo real</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Portal de autoservicio</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de SLA</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Automatización de flujos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Dashboard personalizable</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Reportes avanzados</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Base de conocimiento</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>API REST completa</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                            <h2 class="text-4xl font-bold text-white mb-4">¿Listo para mejorar tu Servicio al Cliente?</h2>
+                            <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                                Nuestras soluciones están diseñadas para integrarse perfectamente y llevar tu operación al siguiente nivel.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                    Solicitar Consulta
+                                </button>
+                                <button onclick="showPage('inicio')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                    Ver más soluciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="contact-center" class="page hidden">
+            <div class="min-h-screen bg-white py-20">
+                <div class="container mx-auto px-6">
+                    <!-- Product Hero -->
+                    <section class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                        <div>
+                            <h1 class="text-5xl font-bold mb-4">Solución de Contact Center</h1>
+                            <p class="text-xl text-gray-600 mb-8">Gestiona campañas entrantes y salientes con discadores predictivos, IVR y monitoreo en tiempo real para maximizar la eficiencia de tus agentes.</p>
+                            <div class="flex gap-4">
+                                <button onclick="showPage('contacto')" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">Solicitar Demo</button>
+                                <button class="bg-gray-200 text-gray-800 px-8 py-3 rounded-xl font-semibold hover:bg-gray-300 transition-all duration-300">Ver Precios</button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=600&h=400&fit=crop" alt="Contact Center" class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                        </div>
+                    </section>
+
+                    <!-- Product Content -->
+                    <div class="max-w-5xl mx-auto">
+                        <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Beneficios Clave</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-cogs text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Operación Eficiente</h4><p class="text-gray-600 text-sm">Optimiza la gestión de llamadas entrantes y salientes con discadores automáticos.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-route text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Experiencia Omnicanal</h4><p class="text-gray-600 text-sm">Ofrece una experiencia de cliente fluida y consistente en todos los canales.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-tachometer-alt text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Mejora de la Productividad</h4><p class="text-gray-600 text-sm">Proporciona a los agentes las herramientas para resolver consultas rápidamente.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-award text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Análisis y Calidad</h4><p class="text-gray-600 text-sm">Monitorea el rendimiento de los agentes y la satisfacción del cliente.</p></div>
+                            </div>
+                        </div>
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Casos de Uso Comunes</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-bullhorn text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Campañas de Telemarketing</h4><p class="text-gray-600 text-sm">Realiza llamadas masivas para ventas o prospección.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-phone-alt text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Soporte Técnico Telefónico</h4><p class="text-gray-600 text-sm">Gestiona colas de llamadas y distribuye a los agentes adecuados.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-poll text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Encuestas de Satisfacción</h4><p class="text-gray-600 text-sm">Automatiza la realización de encuestas post-interacción.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-file-invoice-dollar text-3xl text-pink-600"></i></div><h4 class="font-bold text-lg mb-2">Cobranzas y Recordatorios</h4><p class="text-gray-600 text-sm">Gestiona campañas de recordatorios de pago de forma eficiente.</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-tech-light rounded-3xl p-8 lg:p-12">
+                            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Características Principales</h2>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Campañas entrantes/salientes</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Discado predictivo</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>IVR personalizable</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Grabación de llamadas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Distribución inteligente (ACD)</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>CRM integrado</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Monitoreo en tiempo real</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Reportes avanzados</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de scripts</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Supervisión de agentes</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                            <h2 class="text-4xl font-bold text-white mb-4">¿Listo para optimizar tu Estrategia de Marketing?</h2>
+                            <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                                Nuestras soluciones están diseñadas para integrarse perfectamente y llevar tu operación al siguiente nivel.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                    Solicitar Consulta
+                                </button>
+                                <button onclick="showPage('inicio')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                    Ver más soluciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="bots-voz" class="page hidden">
+            <div class="min-h-screen bg-white py-20">
+                <div class="container mx-auto px-6">
+                    <!-- Product Hero -->
+                    <section class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                        <div>
+                            <h1 class="text-5xl font-bold mb-4">Bots de Voz con IA</h1>
+                            <p class="text-xl text-gray-600 mb-8">Automatiza llamadas para agendar citas, enviar recordatorios y realizar encuestas con una voz natural, operando 24/7 para mejorar la eficiencia.</p>
+                            <div class="flex gap-4">
+                                <button onclick="showPage('contacto')" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">Solicitar Demo</button>
+                                <button class="bg-gray-200 text-gray-800 px-8 py-3 rounded-xl font-semibold hover:bg-gray-300 transition-all duration-300">Ver Precios</button>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1589254065878-42c9da997008?w=600&h=400&fit=crop" alt="Voice AI Bots" class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                        </div>
+                    </section>
+
+                    <!-- Product Content -->
+                    <div class="max-w-5xl mx-auto">
+                        <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Beneficios Clave</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-phone-volume text-3xl text-indigo-600"></i></div><h4 class="font-bold text-lg mb-2">Automatización a Escala</h4><p class="text-gray-600 text-sm">Realiza miles de llamadas simultáneamente sin intervención humana.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-coins text-3xl text-indigo-600"></i></div><h4 class="font-bold text-lg mb-2">Reducción de Costos</h4><p class="text-gray-600 text-sm">Disminuye la necesidad de agentes humanos para tareas repetitivas.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-infinity text-3xl text-indigo-600"></i></div><h4 class="font-bold text-lg mb-2">Disponibilidad Total</h4><p class="text-gray-600 text-sm">Opera 24/7, permitiendo a los clientes interactuar en su horario.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-microphone-alt text-3xl text-indigo-600"></i></div><h4 class="font-bold text-lg mb-2">Interacción Natural</h4><p class="text-gray-600 text-sm">Utiliza tecnología avanzada para conversaciones fluidas y naturales.</p></div>
+                            </div>
+                        </div>
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Casos de Uso Comunes</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-calendar-alt text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Agendamiento de Citas</h4><p class="text-gray-600 text-sm">Llama a los clientes para programar o confirmar citas médicas o de servicio.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-bell text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Recordatorios de Pago</h4><p class="text-gray-600 text-sm">Realiza llamadas automáticas para recordar fechas de vencimiento.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-poll-h text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Encuestas Telefónicas</h4><p class="text-gray-600 text-sm">Recopila feedback de clientes a gran escala de forma automatizada.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-user-check text-3xl text-purple-600"></i></div><h4 class="font-bold text-lg mb-2">Calificación de Leads</h4><p class="text-gray-600 text-sm">Realiza una primera llamada a los leads para filtrar y calificar su interés.</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-tech-light rounded-3xl p-8 lg:p-12">
+                            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Características Principales</h2>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Llamadas salientes y entrantes</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Agendamiento de citas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Recordatorios automáticos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Encuestas por teléfono</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Reconocimiento de voz (ASR)</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Síntesis de voz natural (TTS)</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Transferencia a humanos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Análisis de emociones en voz</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración con CRM</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Reportes de rendimiento</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                            <h2 class="text-4xl font-bold text-white mb-4">¿Listo para optimizar tu Estrategia de Marketing?</h2>
+                            <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                                Nuestras soluciones están diseñadas para integrarse perfectamente y llevar tu operación al siguiente nivel.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                    Solicitar Consulta
+                                </button>
+                                <button onclick="showPage('inicio')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                    Ver más soluciones
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página Industria -->
+        <div id="industria" class="page hidden">
+            <div class="min-h-screen bg-tech-gray py-20">
+                <div class="container mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h1 class="text-5xl font-bold bg-gradient-to-r from-purple-600 to-pink-500 bg-clip-text text-transparent mb-6">
+                            Soluciones por Industria
+                        </h1>
+                        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                            Cada industria tiene desafíos únicos. Nuestras soluciones están diseñadas específicamente para abordar las necesidades particulares de tu sector empresarial.
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+                        <!-- Card: Servicios -->
+                        <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col group">
+                            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80" alt="Empresas de Servicios" class="w-full h-48 object-cover">
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-blue-100 to-purple-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                        <i class="fas fa-briefcase text-xl text-purple-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold">Empresas de Servicios</h3>
+                                        <p class="text-sm text-gray-500">Consultoría, legal, contabilidad</p>
+                                    </div>
+                                </div>
+                                <h4 class="font-semibold text-gray-700 mb-2">Soluciones Específicas:</h4>
+                                <ul class="text-gray-600 space-y-2 text-sm flex-grow">
+                                    <li>• CRM para gestión de clientes</li>
+                                    <li>• Bots de IA para atención 24/7</li>
+                                    <li>• Sistema de tickets y soporte</li>
+                                    <li>• Contact center para campañas</li>
+                                    <li>• Monitoreo de infraestructura IT</li>
+                                </ul>
+                                <button onclick="showPage('contacto')" class="mt-6 bg-white border-2 border-purple-600 text-purple-600 font-semibold py-2 px-4 rounded-lg group-hover:bg-purple-600 group-hover:text-white transition-colors">
+                                    Conocer más detalles
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Card: Retail -->
+                        <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col group">
+                            <img src="https://images.unsplash.com/photo-1522204523234-8729aa6e3d5f?w=800&q=80" alt="Retail y E-commerce" class="w-full h-48 object-cover">
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-pink-100 to-rose-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                        <i class="fas fa-shopping-cart text-xl text-rose-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold">Retail y E-commerce</h3>
+                                        <p class="text-sm text-gray-500">Tiendas online, retail físico</p>
+                                    </div>
+                                </div>
+                                <h4 class="font-semibold text-gray-700 mb-2">Soluciones Específicas:</h4>
+                                <ul class="text-gray-600 space-y-2 text-sm flex-grow">
+                                    <li>• Bots de venta por WhatsApp</li>
+                                    <li>• Integración CRM con inventario</li>
+                                    <li>• Soporte multicanal 24/7</li>
+                                    <li>• Análisis de comportamiento</li>
+                                    <li>• Automatización de marketing</li>
+                                </ul>
+                                <button onclick="showPage('contacto')" class="mt-6 bg-white border-2 border-rose-600 text-rose-600 font-semibold py-2 px-4 rounded-lg group-hover:bg-rose-600 group-hover:text-white transition-colors">
+                                    Conocer más detalles
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Card: Educación -->
+                        <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col group">
+                            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=800&q=80" alt="Educación" class="w-full h-48 object-cover">
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-green-100 to-teal-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                        <i class="fas fa-graduation-cap text-xl text-teal-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold">Educación</h3>
+                                        <p class="text-sm text-gray-500">Universidades, colegios</p>
+                                    </div>
+                                </div>
+                                <h4 class="font-semibold text-gray-700 mb-2">Soluciones Específicas:</h4>
+                                <ul class="text-gray-600 space-y-2 text-sm flex-grow">
+                                    <li>• Plataforma de soporte estudiantil</li>
+                                    <li>• Bots para información académica</li>
+                                    <li>• Sistema de tickets para IT</li>
+                                    <li>• Contact center para admisiones</li>
+                                    <li>• Monitoreo de plataformas</li>
+                                </ul>
+                                <button onclick="showPage('contacto')" class="mt-6 bg-white border-2 border-teal-600 text-teal-600 font-semibold py-2 px-4 rounded-lg group-hover:bg-teal-600 group-hover:text-white transition-colors">
+                                    Conocer más detalles
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Card: Salud -->
+                        <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col group">
+                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80" alt="Salud y Bienestar" class="w-full h-48 object-cover">
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-blue-100 to-indigo-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                        <i class="fas fa-heartbeat text-xl text-indigo-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold">Salud y Bienestar</h3>
+                                        <p class="text-sm text-gray-500">Clínicas, hospitales, centros médicos</p>
+                                    </div>
+                                </div>
+                                <h4 class="font-semibold text-gray-700 mb-2">Soluciones Específicas:</h4>
+                                <ul class="text-gray-600 space-y-2 text-sm flex-grow">
+                                    <li>• Bots para agendamiento de citas</li>
+                                    <li>• Sistema de gestión de pacientes</li>
+                                    <li>• Soporte técnico especializado</li>
+                                    <li>• Contact center para seguimiento</li>
+                                    <li>• Monitoreo de equipos médicos</li>
+                                </ul>
+                                <button onclick="showPage('contacto')" class="mt-6 bg-white border-2 border-indigo-600 text-indigo-600 font-semibold py-2 px-4 rounded-lg group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+                                    Conocer más detalles
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Card: Financiero -->
+                        <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col group">
+                            <img src="https://images.unsplash.com/photo-1665686306574-1ace09918530?w=800&q=80" alt="Servicios Financieros" class="w-full h-48 object-cover">
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-yellow-100 to-amber-100 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                        <i class="fas fa-university text-xl text-amber-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold">Servicios Financieros</h3>
+                                        <p class="text-sm text-gray-500">Bancos, aseguradoras, fintech</p>
+                                    </div>
+                                </div>
+                                <h4 class="font-semibold text-gray-700 mb-2">Soluciones Específicas:</h4>
+                                <ul class="text-gray-600 space-y-2 text-sm flex-grow">
+                                    <li>• Bots para consultas financieras</li>
+                                    <li>• CRM especializado en servicios</li>
+                                    <li>• Soporte de alta seguridad</li>
+                                    <li>• Contact center para ventas</li>
+                                    <li>• Monitoreo de transacciones</li>
+                                </ul>
+                                <button onclick="showPage('contacto')" class="mt-6 bg-white border-2 border-amber-600 text-amber-600 font-semibold py-2 px-4 rounded-lg group-hover:bg-amber-600 group-hover:text-white transition-colors">
+                                    Conocer más detalles
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Card: Manufactura -->
+                        <div class="bg-white rounded-2xl shadow-lg overflow-hidden flex flex-col group">
+                            <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?w=800&q=80" alt="Manufactura e Industria" class="w-full h-48 object-cover">
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex items-center mb-4">
+                                    <div class="w-12 h-12 bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                        <i class="fas fa-industry text-xl text-gray-600"></i>
+                                    </div>
+                                    <div>
+                                        <h3 class="text-xl font-bold">Manufactura e Industria</h3>
+                                        <p class="text-sm text-gray-500">Fábricas, producción, logística</p>
+                                    </div>
+                                </div>
+                                <h4 class="font-semibold text-gray-700 mb-2">Soluciones Específicas:</h4>
+                                <ul class="text-gray-600 space-y-2 text-sm flex-grow">
+                                    <li>• Monitoreo de líneas de producción</li>
+                                    <li>• Sistema de inventario automático</li>
+                                    <li>• Soporte técnico industrial</li>
+                                    <li>• Contact center B2B</li>
+                                    <li>• Análisis de eficiencia operacional</li>
+                                </ul>
+                                <button onclick="showPage('contacto')" class="mt-6 bg-white border-2 border-gray-600 text-gray-600 font-semibold py-2 px-4 rounded-lg group-hover:bg-gray-600 group-hover:text-white transition-colors">
+                                    Conocer más detalles
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl shadow-xl p-8 lg:p-12 mb-20">
+                        <div class="grid md:grid-cols-2 gap-12 items-center">
+                             <div class="order-last md:order-first">
+                                <h2 class="text-3xl font-bold text-gray-800 mb-4">¿Por qué elegir nuestras soluciones especializadas?</h2>
+                                <p class="text-lg text-gray-600 mb-6">No solo implementamos tecnología, creamos soluciones que se adaptan perfectamente a los flujos de trabajo y necesidades específicas de tu industria.</p>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-gray-700">
+                                    <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Implementación rápida</span></div>
+                                    <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Personalización por industria</span></div>
+                                    <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Soporte especializado 24/7</span></div>
+                                    <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración con sistemas</span></div>
+                                    <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>ROI demostrable y medible</span></div>
+                                    <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Escalabilidad según crecimiento</span></div>
+                                </div>
+                            </div>
+                            <div>
+                                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80" alt="Soluciones Especializadas" class="rounded-2xl shadow-lg w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                        <h2 class="text-4xl font-bold text-white mb-4">¿Tu industria no está listada?</h2>
+                        <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                            No te preocupes. Nuestras soluciones son flexibles y adaptables. Conversemos sobre cómo podemos ayudar a tu sector específico.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <button onclick="showPage('contacto')" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300">
+                                Consulta Personalizada
+                            </button>
+                            <button onclick="showPage('nosotros')" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300">
+                                Ver Casos de Éxito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página Nosotros -->
+        <div id="nosotros" class="page hidden">
+            <div class="min-h-screen bg-gradient-to-br from-tech-gray to-tech-pink py-20">
+                <div class="container mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h1 class="text-5xl font-bold bg-gradient-to-r from-purple-600 to-pink-500 bg-clip-text text-transparent mb-6">
+                            Sobre Sempitecno
+                        </h1>
+                        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                            Somos una empresa líder en soluciones tecnológicas empresariales, especializada en la implementación de herramientas avanzadas que transforman la manera en que las empresas operan y se relacionan con sus clientes.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl shadow-xl overflow-hidden mb-12">
+                        <div class="grid md:grid-cols-2 items-center">
+                            <div class="p-8 lg:p-12">
+                                <h2 class="text-3xl font-bold mb-4 text-gray-800">Nuestra Misión</h2>
+                                <p class="text-lg text-gray-600 mb-8">
+                                    Impulsar el crecimiento de nuestros clientes mediante la implementación de tecnologías avanzadas que optimizan procesos y generan ventajas competitivas duraderas.
+                                </p>
+
+                                <h2 class="text-3xl font-bold mb-4 text-gray-800">Nuestra Visión</h2>
+                                <p class="text-lg text-gray-600">
+                                    Ser el socio tecnológico de referencia en América Latina, reconocido por nuestra innovación, excelencia en el servicio y el impacto positivo en el éxito de las empresas.
+                                </p>
+                            </div>
+                            <div class="h-64 md:h-full">
+                                <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&h=1000&fit=crop" alt="Equipo de Sempitecno" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Stats Section -->
+                    <section class="py-16">
+                        <div class="container mx-auto px-6">
+                            <div class="text-center mb-12">
+                                <h2 class="text-4xl font-bold text-gray-800 mb-4">Nuestros Logros en Números</h2>
+                                <p class="text-lg text-gray-600">La confianza de nuestros clientes se refleja en estos resultados</p>
+                            </div>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                                <div>
+                                    <div class="text-5xl font-bold bg-gradient-to-r from-purple-600 to-pink-500 bg-clip-text text-transparent mb-2">200+</div>
+                                    <p class="text-gray-600 font-semibold">Clientes Satisfechos</p>
+                                </div>
+                                <div>
+                                    <div class="text-5xl font-bold bg-gradient-to-r from-purple-600 to-pink-500 bg-clip-text text-transparent mb-2">50+</div>
+                                    <p class="text-gray-600 font-semibold">Proyectos Implementados</p>
+                                </div>
+                                <div>
+                                    <div class="text-5xl font-bold bg-gradient-to-r from-purple-600 to-pink-500 bg-clip-text text-transparent mb-2">99.9%</div>
+                                    <p class="text-gray-600 font-semibold">Uptime Garantizado</p>
+                                </div>
+                                <div>
+                                    <div class="text-5xl font-bold bg-gradient-to-r from-purple-600 to-pink-500 bg-clip-text text-transparent mb-2">24/7</div>
+                                    <p class="text-gray-600 font-semibold">Soporte Técnico</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Team Section -->
+                    <div class="bg-white rounded-3xl shadow-xl p-8 lg:p-12 my-12">
+                        <div class="text-center mb-12">
+                            <h2 class="text-4xl font-bold text-gray-800 mb-4">Nuestro Equipo</h2>
+                            <p class="text-lg text-gray-600 max-w-2xl mx-auto">Profesionales apasionados por la tecnología y comprometidos con el éxito de nuestros clientes</p>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-12 items-center">
+                            <div>
+                                <h3 class="text-2xl font-bold mb-4 text-gray-700">Experiencia y Dedicación</h3>
+                                <p class="text-gray-600">
+                                    Nuestro equipo multidisciplinario combina años de experiencia en tecnología, desarrollo de software, análisis de procesos empresariales y atención al cliente. Cada miembro aporta una perspectiva única que enriquece nuestras soluciones.
+                                </p>
+                            </div>
+                            <div class="grid grid-cols-3 gap-4 text-center">
+                                <div>
+                                    <div class="text-4xl font-bold text-purple-600 mb-1">15+</div>
+                                    <p class="text-gray-500 text-sm font-medium">Años de Experiencia</p>
+                                </div>
+                                <div>
+                                    <div class="text-4xl font-bold text-purple-600 mb-1">25+</div>
+                                    <p class="text-gray-500 text-sm font-medium">Especialistas</p>
+                                </div>
+                                <div>
+                                    <div class="text-4xl font-bold text-purple-600 mb-1">100%</div>
+                                    <p class="text-gray-500 text-sm font-medium">Comprometidos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl shadow-xl p-8 lg:p-12">
+                        <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Nuestros Valores</h2>
+                        <div class="grid md:grid-cols-3 gap-8">
+                            <div class="text-center">
+                                <div class="w-20 h-20 bg-gradient-to-br from-blue-100 to-purple-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                                    <i class="fas fa-lightbulb text-3xl text-purple-600"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2">Innovación</h3>
+                                <p class="text-gray-600">Adoptamos las últimas tecnologías para ofrecer soluciones de vanguardia.</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-20 h-20 bg-gradient-to-br from-green-100 to-teal-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                                    <i class="fas fa-handshake text-3xl text-teal-600"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2">Confianza</h3>
+                                <p class="text-gray-600">Construimos relaciones sólidas basadas en la transparencia y el cumplimiento.</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-20 h-20 bg-gradient-to-br from-pink-100 to-rose-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                                    <i class="fas fa-star text-3xl text-rose-600"></i>
+                                </div>
+                                <h3 class="text-xl font-bold mb-2">Excelencia</h3>
+                                <p class="text-gray-600">Nos comprometemos a entregar siempre la más alta calidad en nuestros servicios.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página Contacto -->
+        <div id="contacto" class="page hidden">
+            <div class="min-h-screen bg-gradient-to-br from-tech-gray to-tech-light py-20">
+                <div class="container mx-auto px-6">
+                    <div class="max-w-4xl mx-auto">
+                        <div class="text-center mb-16">
+                            <h1 class="text-5xl font-bold bg-gradient-to-r from-purple-600 to-pink-500 bg-clip-text text-transparent mb-6">
+                                Contáctanos
+                            </h1>
+                            <p class="text-xl text-gray-600">
+                                Estamos listos para transformar tu empresa con tecnología de vanguardia
+                            </p>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-12">
+                            <!-- Formulario -->
+                            <div class="bg-white rounded-3xl shadow-xl p-8">
+                                <h2 class="text-2xl font-bold mb-6 text-gray-800">Solicita una Consulta</h2>
+                                <form class="space-y-6" novalidate>
+                                    <div>
+                                        <label class="block text-gray-700 font-semibold mb-2">Nombre Completo</label>
+                                        <input type="text" name="nombre" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Tu nombre completo" required>
+                                    </div>
+                                    <div>
+                                        <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                                        <input type="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="tu@email.com" required>
+                                    </div>
+                                    <div>
+                                        <label class="block text-gray-700 font-semibold mb-2">Teléfono</label>
+                                        <input type="tel" name="telefono" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="+1 234 567 8900">
+                                    </div>
+                                    <div>
+                                        <label class="block text-gray-700 font-semibold mb-2">Empresa</label>
+                                        <input type="text" name="empresa" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Nombre de tu empresa" required>
+                                    </div>
+                                    <div>
+                                        <label class="block text-gray-700 font-semibold mb-2">Solución de Interés</label>
+                                        <select name="solucion" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500">
+                                            <option value="">Selecciona una opción</option>
+                                            <option value="Zabbix">Monitoreo - Zabbix</option>
+                                            <option value="Otobo">Mesa de Ayuda - Otobo</option>
+                                            <option value="GLPI">Inventario - GLPI</option>
+                                            <option value="Bots IA Ventas">Bots IA Ventas</option>
+                                            <option value="Twenty CRM">Twenty CRM</option>
+                                            <option value="Bots IA Servicio">Bots IA Servicio</option>
+                                            <option value="Zammad">Sistema Tickets - Zammad</option>
+                                            <option value="Contact Center">Contact Center</option>
+                                            <option value="Bots de Voz">Bots de Voz</option>
+                                            <option value="Consultoría">Consultoría Integral</option>
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label class="block text-gray-700 font-semibold mb-2">Mensaje</label>
+                                        <textarea rows="4" name="mensaje" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-purple-500" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                                    </div>
+                                    <button type="submit" class="w-full bg-gradient-to-r from-purple-600 to-pink-500 text-white py-3 px-6 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300">
+                                        Enviar Solicitud
+                                    </button>
+                                </form>
+                            </div>
+
+                            <!-- Información de Contacto -->
+                            <div class="space-y-8">
+                                <div class="bg-white rounded-3xl shadow-xl p-8">
+                                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Información de Contacto</h2>
+                                    <div class="space-y-6">
+                                        <div class="flex items-center space-x-4">
+                                            <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center">
+                                                <i class="fas fa-envelope text-white"></i>
+                                            </div>
+                                            <div>
+                                                <h3 class="font-semibold">Email</h3>
+                                                <p class="text-gray-600">contacto@sempitecno.com</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex items-center space-x-4">
+                                            <div class="w-12 h-12 bg-gradient-to-br from-green-500 to-teal-600 rounded-lg flex items-center justify-center">
+                                                <i class="fas fa-phone text-white"></i>
+                                            </div>
+                                            <div>
+                                                <h3 class="font-semibold">Teléfono</h3>
+                                                <p class="text-gray-600">+1 (555) 123-4567</p>
+                                            </div>
+                                        </div>
+                                        <div class="flex items-center space-x-4">
+                                            <div class="w-12 h-12 bg-gradient-to-br from-pink-500 to-rose-600 rounded-lg flex items-center justify-center">
+                                                <i class="fas fa-map-marker-alt text-white"></i>
+                                            </div>
+                                            <div>
+                                                <h3 class="font-semibold">Oficina</h3>
+                                                <p class="text-gray-600">123 Tech Plaza, Suite 456<br>Ciudad Tecnológica, TC 12345</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="bg-white rounded-3xl shadow-xl p-8">
+                                    <h2 class="text-2xl font-bold mb-6 text-gray-800">Síguenos</h2>
+                                    <div class="flex space-x-4">
+                                        <a href="#" class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center text-white hover:bg-blue-700 transition-colors">
+                                            <i class="fab fa-linkedin"></i>
+                                        </a>
+                                        <a href="#" class="w-12 h-12 bg-blue-500 rounded-lg flex items-center justify-center text-white hover:bg-blue-600 transition-colors">
+                                            <i class="fab fa-twitter"></i>
+                                        </a>
+                                        <a href="#" class="w-12 h-12 bg-blue-800 rounded-lg flex items-center justify-center text-white hover:bg-blue-900 transition-colors">
+                                            <i class="fab fa-facebook"></i>
+                                        </a>
+                                        <a href="#" class="w-12 h-12 bg-red-600 rounded-lg flex items-center justify-center text-white hover:bg-red-700 transition-colors">
+                                            <i class="fab fa-youtube"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-8 h-8 bg-gradient-to-br from-purple-500 to-pink-400 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-microchip text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold">Sempitecno</span>
+                    </div>
+                    <p class="text-gray-400">Transformando empresas con tecnología de vanguardia desde 2025.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Productos IT</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" onclick="showPage('zabbix')" class="hover:text-white transition-colors">Zabbix</a></li>
+                        <li><a href="#" onclick="showPage('otobo')" class="hover:text-white transition-colors">Otobo</a></li>
+                        <li><a href="#" onclick="showPage('glpi')" class="hover:text-white transition-colors">GLPI</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Productos IA</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" onclick="showPage('bots-ventas')" class="hover:text-white transition-colors">Bots Ventas</a></li>
+                        <li><a href="#" onclick="showPage('bots-servicio')" class="hover:text-white transition-colors">Bots Servicio</a></li>
+                        <li><a href="#" onclick="showPage('bots-voz')" class="hover:text-white transition-colors">Bots de Voz</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Empresa</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" onclick="showPage('nosotros')" class="hover:text-white transition-colors">Nosotros</a></li>
+                        <li><a href="#" onclick="showPage('industria')" class="hover:text-white transition-colors">Industrias</a></li>
+                        <li><a href="#" onclick="showPage('contacto')" class="hover:text-white transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Sempitecno. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

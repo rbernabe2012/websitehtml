@@ -1,5 +1,4 @@
 document.addEventListener('DOMContentLoaded', function() {
-    const mainContent = document.getElementById('main-content');
     const mobileMenu = document.getElementById('mobile-menu');
     const menuIcon = document.getElementById('mobile-menu-icon');
     const mobileSubMenu = document.getElementById('mobile-submenu-products');
@@ -9,12 +8,13 @@ document.addEventListener('DOMContentLoaded', function() {
     const mobileProductsButton = document.getElementById('mobile-submenu-button');
 
     const productPages = [
-        'zabbix', 'otobo', 'glpi', 'bots-ventas', 'twenty-crm',
-        'bots-servicio', 'zammad', 'contact-center', 'bots-voz'
+        'zabbix.html', 'otobo.html', 'glpi.html', 'bots-ventas.html', 'twenty-crm.html',
+        'bots-servicio.html', 'zammad.html', 'contact-center.html', 'bots-voz.html'
     ];
 
-    function updateActiveNav(pageId) {
-        const isProductPage = productPages.includes(pageId);
+    function updateActiveNav() {
+        const currentPage = window.location.pathname.split('/').pop();
+        const isProductPage = productPages.includes(currentPage);
 
         // Reset all nav links
         document.querySelectorAll('.nav-link').forEach(link => {
@@ -27,33 +27,21 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
         // Activate current page link
-        document.querySelectorAll(`.nav-link[data-page="${pageId}"]`).forEach(link => {
+        document.querySelectorAll(`.nav-link[href="${currentPage}"]`).forEach(link => {
             link.classList.add('text-purple-600', 'font-bold');
         });
+
+        if (currentPage === '' || currentPage === 'index.html') {
+            document.querySelectorAll('.nav-link[href="index.html"]').forEach(link => {
+                link.classList.add('text-purple-600', 'font-bold');
+            });
+        }
+
 
         // Activate "Productos" button if a product page is active
         if (isProductPage) {
             if(desktopProductsButton) desktopProductsButton.classList.add('text-purple-600', 'font-bold');
             if(mobileProductsButton) mobileProductsButton.classList.add('text-purple-600', 'font-bold');
-        }
-    }
-
-    function showPage(pageId) {
-        const pages = mainContent.querySelectorAll('.page');
-        pages.forEach(page => {
-            page.classList.add('hidden');
-        });
-
-        const targetPage = document.getElementById(pageId);
-        if (targetPage) {
-            targetPage.classList.remove('hidden');
-        }
-
-        window.scrollTo(0, 0);
-        updateActiveNav(pageId);
-
-        if (!mobileMenu.classList.contains('hidden')) {
-            toggleMobileMenu();
         }
     }
 
@@ -68,17 +56,6 @@ document.addEventListener('DOMContentLoaded', function() {
         mobileSubMenu.classList.toggle('hidden');
         mobileSubMenuIcon.classList.toggle('rotate-180');
     }
-
-    document.body.addEventListener('click', function(e) {
-        const navLink = e.target.closest('.nav-link');
-        if (navLink && navLink.dataset.page) {
-            e.preventDefault();
-            showPage(navLink.dataset.page);
-            if (navLink.tagName === 'BUTTON' && !navLink.closest('form')) {
-                addButtonLoadingState(navLink);
-            }
-        }
-    });
 
     const mobileMenuButton = document.getElementById('mobile-menu-button');
     if (mobileMenuButton) {
@@ -163,5 +140,5 @@ document.addEventListener('DOMContentLoaded', function() {
         }, 1500);
     }
 
-    showPage('inicio');
+    updateActiveNav();
 });

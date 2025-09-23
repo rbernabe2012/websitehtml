@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sempitecno - Soluciones Tecnológicas Empresariales</title>
+
+    <meta name="description" content="Sempitecno ofrece soluciones tecnológicas avanzadas para departamentos de IT, ventas, servicio al cliente y marketing. Implementamos plataformas de monitoreo, bots con IA, CRM y contact centers.">
+    <meta name="author" content="Sempitecno">
+
+    <meta property="og:title" content="Sempitecno - Soluciones Tecnológicas Empresariales">
+    <meta property="og:description" content="Sempitecno ofrece soluciones tecnológicas avanzadas para departamentos de IT, ventas, servicio al cliente y marketing. Implementamos plataformas de monitoreo, bots con IA, CRM y contact centers.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=630&fit=crop">
+    <meta property="og:image:alt" content="Sempitecno - Tecnología empresarial">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sempitecno - Soluciones Tecnológicas Empresariales">
+    <meta name="twitter:description" content="Sempitecno ofrece soluciones tecnológicas avanzadas para departamentos de IT, ventas, servicio al cliente y marketing. Implementamos plataformas de monitoreo, bots con IA, CRM y contact centers.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=630&fit=crop">
+
+    <link rel="canonical" href="https://sempitecno.com">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Sempitecno",
+      "url": "https://sempitecno.com",
+      "description": "Sempitecno ofrece soluciones tecnológicas avanzadas para departamentos de IT, ventas, servicio al cliente y marketing.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sempitecno"
+      }
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'tech-gray': '#f8fafc',
+                        'tech-light': '#f1f5f9',
+                        'tech-pink': '#fdf2f8',
+                        'tech-accent': '#e2e8f0',
+                        'tech-dark': '#64748b'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-tech-gray text-gray-800">
+    <!-- Header with Navigation -->
+    <header class="bg-white/80 backdrop-blur-lg shadow-sm sticky top-0 z-40">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-400 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-microchip text-white text-lg"></i>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-purple-600 to-pink-500 bg-clip-text text-transparent">
+                        Sempitecno
+                    </span>
+                </div>
+
+                <!-- Desktop Navigation Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" data-page="inicio" class="nav-link text-gray-900 font-medium hover:text-purple-600 transition-colors">Inicio</a>
+
+                    <!-- Productos Dropdown -->
+                    <div class="relative group">
+                        <button id="desktop-products-button" class="nav-link text-gray-900 font-medium hover:text-purple-600 transition-colors flex items-center">
+                            Productos <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-80 bg-white rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
+                            <div class="p-4">
+                                <div class="space-y-4">
+                                    <div>
+                                        <h4 class="font-semibold text-purple-600 mb-2">IT / Tecnología</h4>
+                                        <div class="space-y-1">
+                                            <a href="zabbix.html" data-page="zabbix" class="nav-link block text-sm text-gray-700 hover:text-purple-600 py-1">Zabbix - Monitoreo</a>
+                                            <a href="otobo.html" data-page="otobo" class="nav-link block text-sm text-gray-700 hover:text-purple-600 py-1">Otobo - Mesa de Ayuda</a>
+                                            <a href="glpi.html" data-page="glpi" class="nav-link block text-sm text-gray-700 hover:text-purple-600 py-1">GLPI - Inventario</a>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-rose-600 mb-2">Ventas</h4>
+                                        <div class="space-y-1">
+                                            <a href="bots-ventas.html" data-page="bots-ventas" class="nav-link block text-sm text-gray-700 hover:text-rose-600 py-1">Bots IA Ventas</a>
+                                            <a href="twenty-crm.html" data-page="twenty-crm" class="nav-link block text-sm text-gray-700 hover:text-rose-600 py-1">Twenty CRM</a>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-teal-600 mb-2">Servicio al Cliente</h4>
+                                        <div class="space-y-1">
+                                            <a href="bots-servicio.html" data-page="bots-servicio" class="nav-link block text-sm text-gray-700 hover:text-teal-600 py-1">Bots IA Servicio</a>
+                                            <a href="zammad.html" data-page="zammad" class="nav-link block text-sm text-gray-700 hover:text-teal-600 py-1">Zammad - Tickets</a>
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-red-600 mb-2">Marketing</h4>
+                                        <div class="space-y-1">
+                                            <a href="contact-center.html" data-page="contact-center" class="nav-link block text-sm text-gray-700 hover:text-red-600 py-1">Contact Center</a>
+                                            <a href="bots-voz.html" data-page="bots-voz" class="nav-link block text-sm text-gray-700 hover:text-red-600 py-1">Bots de Voz</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="industria.html" data-page="industria" class="nav-link text-gray-900 font-medium hover:text-purple-600 transition-colors">Industria</a>
+                    <a href="nosotros.html" data-page="nosotros" class="nav-link text-gray-900 font-medium hover:text-purple-600 transition-colors">Nosotros</a>
+                    <a href="contacto.html" data-page="contacto" class="nav-link text-white font-medium hover:text-white transition-colors bg-gradient-to-r from-purple-600 to-pink-500 px-4 py-2 rounded-xl">Contacto</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden">
+                    <i id="mobile-menu-icon" class="fas fa-bars text-gray-700 text-2xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden fixed inset-0 bg-white z-50">
+        <div class="flex flex-col h-full pt-24 px-6 space-y-4 text-center">
+            <a href="index.html" data-page="inicio" class="nav-link text-2xl font-medium text-gray-800 hover:text-purple-600">Inicio</a>
+
+            <!-- Mobile Productos Dropdown -->
+            <div>
+                <button id="mobile-submenu-button" class="w-full text-2xl font-medium text-gray-800 hover:text-purple-600 flex items-center justify-center">
+                    Productos <i id="mobile-submenu-icon" class="fas fa-chevron-down ml-2 text-sm transition-transform"></i>
+                </button>
+                <div id="mobile-submenu-products" class="hidden mt-4 space-y-4">
+                        <div>
+                        <h4 class="font-semibold text-purple-600 mb-2">IT / Tecnología</h4>
+                        <a href="zabbix.html" data-page="zabbix" class="nav-link block text-lg text-gray-700 py-1">Zabbix</a>
+                        <a href="otobo.html" data-page="otobo" class="nav-link block text-lg text-gray-700 py-1">Otobo</a>
+                        <a href="glpi.html" data-page="glpi" class="nav-link block text-lg text-gray-700 py-1">GLPI</a>
+                    </div>
+                        <div>
+                        <h4 class="font-semibold text-rose-600 mb-2">Ventas</h4>
+                        <a href="bots-ventas.html" data-page="bots-ventas" class="nav-link block text-lg text-gray-700 py-1">Bots IA Ventas</a>
+                        <a href="twenty-crm.html" data-page="twenty-crm" class="nav-link block text-lg text-gray-700 py-1">Twenty CRM</a>
+                    </div>
+                        <div>
+                        <h4 class="font-semibold text-teal-600 mb-2">Servicio al Cliente</h4>
+                        <a href="bots-servicio.html" data-page="bots-servicio" class="nav-link block text-lg text-gray-700 py-1">Bots IA Servicio</a>
+                        <a href="zammad.html" data-page="zammad" class="nav-link block text-lg text-gray-700 py-1">Zammad</a>
+                    </div>
+                        <div>
+                        <h4 class="font-semibold text-red-600 mb-2">Marketing</h4>
+                        <a href="contact-center.html" data-page="contact-center" class="nav-link block text-lg text-gray-700 py-1">Contact Center</a>
+                        <a href="bots-voz.html" data-page="bots-voz" class="nav-link block text-lg text-gray-700 py-1">Bots de Voz</a>
+                    </div>
+                </div>
+            </div>
+
+            <a href="industria.html" data-page="industria" class="nav-link text-2xl font-medium text-gray-800 hover:text-purple-600">Industria</a>
+            <a href="nosotros.html" data-page="nosotros" class="nav-link text-2xl font-medium text-gray-800 hover:text-purple-600">Nosotros</a>
+            <a href="contacto.html" data-page="contacto" class="nav-link text-2xl font-medium text-gray-800 hover:text-purple-600">Contacto</a>
+        </div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main id="main-content">
+        <div id="otobo" class="page">
+            <div class="min-h-screen bg-white py-20">
+                <div class="container mx-auto px-6">
+                    <!-- Product Hero -->
+                    <section class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                        <div>
+                            <h1 class="text-5xl font-bold mb-4">Otobo: Mesa de Ayuda Inteligente</h1>
+                            <p class="text-xl text-gray-600 mb-8">Centraliza y automatiza la gestión de tickets de soporte para ofrecer una atención al cliente más rápida y eficiente.</p>
+                            <div class="flex gap-4">
+                                <a href="contacto.html" class="bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg transform hover:scale-105 transition-all duration-300 text-center">Solicitar Demo</a>
+                                <a href="contacto.html" class="bg-gray-200 text-gray-800 px-8 py-3 rounded-xl font-semibold hover:bg-gray-300 transition-all duration-300 text-center">Ver Precios</a>
+                            </div>
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=400&fit=crop" alt="OTOBO Help Desk" class="w-full h-auto object-cover rounded-2xl shadow-lg">
+                        </div>
+                    </section>
+
+                    <!-- Product Content -->
+                    <div class="max-w-5xl mx-auto">
+                        <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Beneficios Clave</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-sitemap text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Organización Centralizada</h4><p class="text-gray-600 text-sm">Gestiona todas las solicitudes de soporte desde un único punto.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-tachometer-alt text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Mejora la Eficiencia</h4><p class="text-gray-600 text-sm">Automatiza la asignación de tickets y los flujos de trabajo.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-book text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Base de Conocimientos</h4><p class="text-gray-600 text-sm">Permite a los usuarios resolver problemas comunes por sí mismos.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-file-contract text-3xl text-green-600"></i></div><h4 class="font-bold text-lg mb-2">Cumplimiento de SLAs</h4><p class="text-gray-600 text-sm">Monitoriza y garantiza los tiempos de respuesta y solución.</p></div>
+                            </div>
+                        </div>
+                         <div class="mb-16">
+                            <h2 class="text-3xl font-bold text-center mb-10 text-gray-800">Casos de Uso Comunes</h2>
+                            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-headset text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Soporte técnico interno</h4><p class="text-gray-600 text-sm">Gestiona las incidencias y solicitudes de los empleados.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-users text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Atención al Cliente</h4><p class="text-gray-600 text-sm">Centraliza las consultas de clientes por email o portal.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-exchange-alt text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Gestión de Cambios de TI</h4><p class="text-gray-600 text-sm">Documenta y aprueba cambios en la infraestructura.</p></div>
+                                <div class="bg-white p-6 rounded-xl shadow-md text-center"><div class="flex justify-center items-center mb-3"><i class="fas fa-life-ring text-3xl text-blue-600"></i></div><h4 class="font-bold text-lg mb-2">Portal de Autoservicio</h4><p class="text-gray-600 text-sm">Ofrece a los usuarios un canal para crear tickets y consultar FAQs.</p></div>
+                            </div>
+                        </div>
+                        <div class="bg-tech-light rounded-3xl p-8 lg:p-12">
+                            <h2 class="text-3xl font-bold mb-8 text-center text-gray-800">Características Principales</h2>
+                            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-4">
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión completa de tickets</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Portal de autoservicio</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Automatización de procesos</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Base de conocimiento</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>SLA configurables</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Escalación automática</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración con email</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Dashboard de métricas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Reportes detallados</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>API para integraciones</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Gestión de activos de TI</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Flujos de trabajo</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Integración LDAP</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Campos personalizables</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Respuestas predefinidas</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Encuestas de satisfacción</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Soporte multilingüe</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Control de tiempo</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Importación y exportación</span></div>
+                                <div class="flex items-center space-x-3"><i class="fas fa-check-circle text-green-500"></i><span>Notificaciones avanzadas</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-20">
+                        <div class="bg-pink-700 rounded-3xl p-10 lg:p-16 text-center">
+                            <h2 class="text-4xl font-bold text-white mb-4">¿Listo para potenciar tu departamento de TI?</h2>
+                            <p class="text-lg text-white/90 max-w-2xl mx-auto mb-8">
+                                Nuestras soluciones están diseñadas para integrarse perfectamente y llevar tu operación al siguiente nivel.
+                            </p>
+                            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                <a href="contacto.html" class="bg-white text-pink-700 px-8 py-3 rounded-xl font-semibold hover:bg-gray-100 transition-all duration-300 text-center">
+                                    Solicitar una Consulta
+                                </a>
+                                <a href="index.html" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-xl font-semibold hover:bg-white/20 transition-all duration-300 text-center">
+                                    Volver al Inicio
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 text-left">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center justify-start space-x-3 mb-4">
+                        <div class="w-8 h-8 bg-gradient-to-br from-purple-500 to-pink-400 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-microchip text-white text-sm"></i>
+                        </div>
+                        <span class="text-xl font-bold">Sempitecno</span>
+                    </div>
+                    <p class="text-gray-400">Soluciones tecnológicas avanzadas para transformar tu empresa y optimizar tus procesos de negocio.</p>
+                    <div class="flex space-x-4 justify-start mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Soluciones de TI</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="zabbix.html" data-page="zabbix" class="nav-link hover:text-white transition-colors">Zabbix</a></li>
+                        <li><a href="otobo.html" data-page="otobo" class="nav-link hover:text-white transition-colors">Otobo</a></li>
+                        <li><a href="glpi.html" data-page="glpi" class="nav-link hover:text-white transition-colors">GLPI</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Soluciones con IA</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="bots-ventas.html" data-page="bots-ventas" class="nav-link hover:text-white transition-colors">Bots Ventas</a></li>
+                        <li><a href="bots-servicio.html" data-page="bots-servicio" class="nav-link hover:text-white transition-colors">Bots Servicio</a></li>
+                        <li><a href="bots-voz.html" data-page="bots-voz" class="nav-link hover:text-white transition-colors">Bots de Voz</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center justify-start">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <a href="mailto:hello@sempitecno.com" class="hover:text-white transition-colors">hello@sempitecno.com</a>
+                        </li>
+                        <li class="flex items-center justify-start">
+                            <i class="fas fa-phone mr-2"></i>
+                            <a href="tel:0999999999" class="hover:text-white transition-colors">0999999999</a>
+                        </li>
+                        <li class="flex items-center justify-start">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            <span>Av. León Febres Cordero Km 14.5</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Sempitecno. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
